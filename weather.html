@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- OpenLayers -->
+    <script src="OpenLayers/OpenLayers.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Weather JS -->
+    <script src="weather.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-cloud-sun"></i>
+
+            <h1>Weather Dashboard</h1>
+
+        </div>
+
+        <p>
+            Click anywhere on the map to instantly view live weather information.
+        </p>
+
+    </header>
+
+
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- MAP -->
+
+        <div class="map-section">
+
+            <div id="map"></div>
+
+        </div>
+
+
+
+        <!-- WEATHER PANEL -->
+
+        <div class="weather-panel">
+
+            <div class="weather-card">
+
+                <div id="output">
+
+                    <div class="welcome">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <h2>Select a Location</h2>
+
+                        <p>
+                            Click anywhere on the map to retrieve weather information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        Built with OpenLayers & OpenWeatherMap
+
+    </footer>
+
+
+
+    <script>
+
+        initialize();
+
+    </script>
+
+</body>
+
+</html>
